@@ -16,6 +16,8 @@ network stack.
  ╚═╝      ╚═════╝ ╚═╝  ╚═══╝ ╚═════╝     ╚═╝  ╚═══╝╚══════╝   ╚═╝
 ```
 
+![pong.net screenshot](./public/image.png)
+
 ## Features
 
 - **Fully decentralized connectivity** powered by [libp2p](https://libp2p.io):
