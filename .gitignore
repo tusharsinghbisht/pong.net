@@ -1,0 +1,8 @@
+# Build artifacts
+pong.net.exe
+pong.net
+*.exe
+
+# Go
+*.test
+*.out
